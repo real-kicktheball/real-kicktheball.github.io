@@ -1,5 +1,5 @@
 ---
-{"title":"나이츠 프론티어에서 팀을 모아 온라인 CTF 참여하기","date":"2026-11-29","category":"ctf","section":[],"tags":["N0v4CTF 2026","나이츠 프론티어","CTF"],"summary":"나이츠 프론티어 3기 팀원들과 참가한 N0v4 CTF 2026의 결과와 소감, 문제 풀이."}
+{"title":"나이츠 프론티어에서 팀을 모아 온라인 CTF 참여하기","date":"2026-11-29","category":"ctf","section":[],"tags":["N0v4CTF 2026","나이츠 프론티어","CTF"],"summary":"나이츠 프론티어 3기 팀원들과 참가한 N0v4 CTF 2026의 결과와 소감, 문제 풀이.","pinned":true}
 ---
 
 # N0v4 CTF 2026
