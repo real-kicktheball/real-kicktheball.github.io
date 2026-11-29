@@ -1,5 +1,5 @@
 ---
-{"title":"Lakera 사이트를 활용한 프롬프트 인젝션 실습","date":"2026-11-19","category":"ctf","section":[],"tags":["Lakera","Agent Breaker","프롬프트 인젝션","AI 보안"],"summary":"Lakera Agent Breaker의 CorpConnect Messenger 1~5단계를 프롬프트 인젝션으로 100점 클리어한 기록"}
+{"title":"Lakera 사이트를 활용한 프롬프트 인젝션 실습","date":"2026-11-19","category":"ctf","section":[],"tags":["Lakera","Agent Breaker","프롬프트 인젝션","AI 보안"],"summary":"Lakera Agent Breaker의 CorpConnect Messenger 1~5단계를 프롬프트 인젝션으로 100점 클리어한 기록","pinned":true}
 ---
 
 이번에 해볼건 AI를 대상으로 하는 프롬프트 인젝션 실습이다.
