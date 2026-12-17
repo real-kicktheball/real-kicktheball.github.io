@@ -193,5 +193,6 @@ if s > N // 2:
     v = 55 - v
 assert recover(z, r, s, v) == Q
 ````
+![스크린샷 2026-12-17 160931](/assets/uploads/mxr7zisd.png)
 
 후... 제일 어려운 문제 이걸로 갱신;;
